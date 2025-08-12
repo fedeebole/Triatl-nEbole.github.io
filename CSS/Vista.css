@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #62aeea, #1c1c1c);
+  color: #f2f2f2; /* letras claras */
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-top: 0;
+}
+
+.contenedor-profesor {
+  margin: 20px 0;
+}
+
+.profesor-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 4px solid #ff5c47;
+  object-fit: cover;
+  object-position: center 10%; /* 👈 Esto es lo nuevo */
+}
+
+.botones {
+  margin-top: 20px;
+}
+
+.boton {
+  background-color: #ff5c47;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 0.9em;
+}
